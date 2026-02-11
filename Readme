@@ -1,0 +1,11 @@
+Readme
+
+1. Open the file CaptureManager.swift in the project.
+
+2. Locate the authorize() method.
+
+3. Inside this method, find the call to performCustomLogin(username:password:).
+
+4. Replace the existing values with the Entrupy-provided username and password.
+
+5. Save the file and rebuild the project.
