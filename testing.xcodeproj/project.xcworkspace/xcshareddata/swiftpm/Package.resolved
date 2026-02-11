@@ -1,0 +1,15 @@
+{
+  "originHash" : "2a4a3f9cea55c9e175eb105b9d811f24223b362a73065d1927119e42d2274af9",
+  "pins" : [
+    {
+      "identity" : "entrupy-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/entrupy/entrupy-sdk-iOS.git",
+      "state" : {
+        "revision" : "13dc7eeb70ac9e39f50cf31fabd8292e9ab19280",
+        "version" : "2.0.8"
+      }
+    }
+  ],
+  "version" : 3
+}
